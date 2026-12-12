@@ -1,0 +1,828 @@
+{
+  "schema": 1,
+  "models": [
+    {
+      "id": "gpt-6.3-astra",
+      "name": "GPT-6.3 Astra",
+      "family": "Astra",
+      "release_date": "2026-12-11",
+      "lifecycle": "rolling_out",
+      "auth": [
+        "chatgpt",
+        "api-key"
+      ],
+      "subscription_eligibility": [
+        "Plus"
+      ],
+      "min_cli": null,
+      "public_availability": "rolling_out",
+      "reasoning": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "reasoning_scope": "API fixed reasoning; CLI picker unobserved",
+      "plan_speeds": [
+        "standard",
+        "fast"
+      ],
+      "speed_consumption": {
+        "standard": {
+          "included": 1,
+          "credits": 1
+        },
+        "fast": {
+          "included": 2,
+          "credits": 2
+        }
+      },
+      "default_context": 272000,
+      "max_context": 872000,
+      "max_output": null,
+      "context_evidence": "OpenAI Codex models documentation",
+      "api_max_output": 128000,
+      "five_hour_plus": [
+        18,
+        150
+      ],
+      "weekly": "shared weekly limits may apply; read observed windows",
+      "shared_quota": "ChatGPT Work and Codex included usage",
+      "credits_per_million": [
+        200,
+        10,
+        1000
+      ],
+      "api_usd_per_million_short_context": [
+        8,
+        0.4,
+        40
+      ],
+      "promotions": [],
+      "announcement_note": "User reported 3x usage announcement; published range is 3x GPT-6.2 Astra at both endpoints. Separate offer and expiry unverified.",
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "api_modalities": [
+        "text",
+        "image",
+        "audio",
+        "video via Responses tool"
+      ],
+      "benchmark_refs": [
+        "terminal-bench-4.1-astra-63"
+      ],
+      "capabilities": "complex engineering, design, research",
+      "limitations": [
+        "Picker exposure and inference access unverified; no local client minimum documented"
+      ],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md",
+        "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra.md",
+        "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "qualitative, moderate"
+    },
+    {
+      "id": "gpt-6.2-astra",
+      "name": "GPT-6.2 Astra",
+      "family": "Astra",
+      "release_date": null,
+      "lifecycle": "active",
+      "auth": [
+        "chatgpt",
+        "api-key"
+      ],
+      "subscription_eligibility": [
+        "Plus"
+      ],
+      "min_cli": null,
+      "public_availability": "unknown",
+      "reasoning": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "reasoning_scope": "local picker",
+      "plan_speeds": [
+        "standard",
+        "fast"
+      ],
+      "speed_consumption": {
+        "standard": {
+          "included": 1,
+          "credits": 1
+        },
+        "fast": {
+          "included": 2,
+          "credits": 2
+        },
+        "ultrafast": {
+          "included": 6,
+          "credits": 6
+        }
+      },
+      "default_context": 272000,
+      "max_context": 872000,
+      "max_output": null,
+      "context_evidence": "OpenAI Codex models documentation",
+      "api_max_output": null,
+      "five_hour_plus": [
+        6,
+        50
+      ],
+      "weekly": "shared weekly limits may apply; read observed windows",
+      "shared_quota": "ChatGPT Work and Codex included usage",
+      "credits_per_million": [
+        200,
+        10,
+        1000
+      ],
+      "api_usd_per_million_short_context": [
+        8,
+        0.4,
+        40
+      ],
+      "promotions": [
+        {
+          "scope": "eligible credits and Enterprise PAYG Ultrafast; Plus has no Ultrafast",
+          "ends": "2027-02-28",
+          "multiplier": 3,
+          "source": "https://learn.chatgpt.com/docs/pricing.md"
+        }
+      ],
+      "announcement_note": null,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": "complex coding and research",
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "qualitative, moderate"
+    },
+    {
+      "id": "gpt-6.2-sol",
+      "name": "GPT-6.2 Sol",
+      "family": "Sol",
+      "release_date": null,
+      "lifecycle": "active",
+      "auth": [
+        "chatgpt",
+        "api-key"
+      ],
+      "subscription_eligibility": [
+        "Plus"
+      ],
+      "min_cli": null,
+      "public_availability": "unknown",
+      "reasoning": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "reasoning_scope": "local picker",
+      "plan_speeds": [
+        "standard",
+        "fast"
+      ],
+      "speed_consumption": {
+        "standard": {
+          "included": 1,
+          "credits": 1
+        },
+        "fast": {
+          "included": 2,
+          "credits": 2
+        },
+        "ultrafast": {
+          "included": 6,
+          "credits": 6
+        }
+      },
+      "default_context": 500000,
+      "max_context": 872000,
+      "max_output": null,
+      "context_evidence": "OpenAI Codex models documentation",
+      "api_max_output": null,
+      "five_hour_plus": [
+        17,
+        180
+      ],
+      "weekly": "shared weekly limits may apply; read observed windows",
+      "shared_quota": "ChatGPT Work and Codex included usage",
+      "credits_per_million": [
+        50,
+        2.5,
+        250
+      ],
+      "api_usd_per_million_short_context": [
+        2,
+        0.1,
+        10
+      ],
+      "promotions": [
+        {
+          "scope": "eligible credits and Enterprise PAYG Ultrafast; Plus has no Ultrafast",
+          "ends": "2027-02-28",
+          "multiplier": 3,
+          "source": "https://learn.chatgpt.com/docs/pricing.md"
+        }
+      ],
+      "announcement_note": null,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": "general coding and analysis",
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "qualitative, moderate"
+    },
+    {
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "family": "Astra",
+      "release_date": null,
+      "lifecycle": "active",
+      "auth": [
+        "chatgpt"
+      ],
+      "subscription_eligibility": [
+        "Plus"
+      ],
+      "min_cli": null,
+      "public_availability": "unknown",
+      "reasoning": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "reasoning_scope": "local picker",
+      "plan_speeds": [
+        "standard",
+        "fast"
+      ],
+      "speed_consumption": {
+        "standard": {
+          "included": 1,
+          "credits": 1
+        },
+        "fast": {
+          "included": 2.5,
+          "credits": 2
+        },
+        "ultrafast": {
+          "included": 8,
+          "credits": 6
+        }
+      },
+      "default_context": 272000,
+      "max_context": 872000,
+      "max_output": null,
+      "context_evidence": "installed client catalog snapshot",
+      "api_max_output": null,
+      "five_hour_plus": [
+        5,
+        45
+      ],
+      "weekly": "shared weekly limits may apply; read observed windows",
+      "shared_quota": "ChatGPT Work and Codex included usage",
+      "credits_per_million": [
+        250,
+        25,
+        1250
+      ],
+      "api_usd_per_million_short_context": null,
+      "promotions": [],
+      "announcement_note": null,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": null,
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "qualitative, moderate"
+    },
+    {
+      "id": "gpt-6.1-sol",
+      "name": "GPT-6.1 Sol",
+      "family": "Sol",
+      "release_date": null,
+      "lifecycle": "active",
+      "auth": [
+        "chatgpt"
+      ],
+      "subscription_eligibility": [
+        "Plus"
+      ],
+      "min_cli": null,
+      "public_availability": "unknown",
+      "reasoning": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "reasoning_scope": "local picker",
+      "plan_speeds": [
+        "standard",
+        "fast"
+      ],
+      "speed_consumption": {
+        "standard": {
+          "included": 1,
+          "credits": 1
+        },
+        "fast": {
+          "included": 2.5,
+          "credits": 2
+        },
+        "ultrafast": {
+          "included": 8,
+          "credits": 6
+        }
+      },
+      "default_context": 500000,
+      "max_context": 872000,
+      "max_output": null,
+      "context_evidence": "OpenAI Codex models documentation",
+      "api_max_output": null,
+      "five_hour_plus": [
+        15,
+        160
+      ],
+      "weekly": "shared weekly limits may apply; read observed windows",
+      "shared_quota": "ChatGPT Work and Codex included usage",
+      "credits_per_million": [
+        50,
+        2.5,
+        250
+      ],
+      "api_usd_per_million_short_context": null,
+      "promotions": [],
+      "announcement_note": null,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": null,
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "qualitative, moderate"
+    },
+    {
+      "id": "gpt-6.1-terra",
+      "name": "GPT-6.1 Terra",
+      "family": "Terra",
+      "release_date": null,
+      "lifecycle": "active",
+      "auth": [
+        "chatgpt"
+      ],
+      "subscription_eligibility": [
+        "Plus"
+      ],
+      "min_cli": "0.159.0",
+      "public_availability": "unknown",
+      "reasoning": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "reasoning_scope": "local picker",
+      "plan_speeds": [
+        "standard",
+        "fast"
+      ],
+      "speed_consumption": {
+        "standard": {
+          "included": 1,
+          "credits": 1
+        },
+        "fast": {
+          "included": 2.5,
+          "credits": 2
+        }
+      },
+      "default_context": 500000,
+      "max_context": 872000,
+      "max_output": null,
+      "context_evidence": "installed client catalog snapshot",
+      "api_max_output": null,
+      "five_hour_plus": [
+        35,
+        285
+      ],
+      "weekly": "shared weekly limits may apply; read observed windows",
+      "shared_quota": "ChatGPT Work and Codex included usage",
+      "credits_per_million": [
+        25,
+        1.25,
+        125
+      ],
+      "api_usd_per_million_short_context": null,
+      "promotions": [],
+      "announcement_note": null,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": "visual reasoning, writing, computer use",
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "qualitative, moderate"
+    },
+    {
+      "id": "gpt-6-sol",
+      "name": "GPT-6 Sol",
+      "family": "Sol",
+      "release_date": null,
+      "lifecycle": "active",
+      "auth": [
+        "chatgpt"
+      ],
+      "subscription_eligibility": [
+        "Plus"
+      ],
+      "min_cli": null,
+      "public_availability": "unknown",
+      "reasoning": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max",
+        "ultra"
+      ],
+      "reasoning_scope": "local picker",
+      "plan_speeds": [
+        "standard",
+        "fast"
+      ],
+      "speed_consumption": {
+        "standard": {
+          "included": 1,
+          "credits": 1
+        },
+        "fast": {
+          "included": 2.5,
+          "credits": 2
+        }
+      },
+      "default_context": 272000,
+      "max_context": 872000,
+      "max_output": null,
+      "context_evidence": "installed client catalog snapshot",
+      "api_max_output": null,
+      "five_hour_plus": [
+        15,
+        150
+      ],
+      "weekly": "shared weekly limits may apply; read observed windows",
+      "shared_quota": "ChatGPT Work and Codex included usage",
+      "credits_per_million": [
+        50,
+        5,
+        250
+      ],
+      "api_usd_per_million_short_context": null,
+      "promotions": [],
+      "announcement_note": null,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": null,
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "qualitative, moderate"
+    },
+    {
+      "id": "gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "family": "Luna",
+      "release_date": null,
+      "lifecycle": "active",
+      "auth": [
+        "chatgpt"
+      ],
+      "subscription_eligibility": [
+        "Plus"
+      ],
+      "min_cli": null,
+      "public_availability": "unknown",
+      "reasoning": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "reasoning_scope": "local picker",
+      "plan_speeds": [
+        "standard",
+        "fast"
+      ],
+      "speed_consumption": {
+        "standard": {
+          "included": 1,
+          "credits": 1
+        },
+        "fast": {
+          "included": 2.5,
+          "credits": 2
+        }
+      },
+      "default_context": 272000,
+      "max_context": 872000,
+      "max_output": null,
+      "context_evidence": "installed client catalog snapshot",
+      "api_max_output": null,
+      "five_hour_plus": [
+        350,
+        3000
+      ],
+      "weekly": "shared weekly limits may apply; read observed windows",
+      "shared_quota": "ChatGPT Work and Codex included usage",
+      "credits_per_million": [
+        2.5,
+        0.25,
+        12.5
+      ],
+      "api_usd_per_million_short_context": null,
+      "promotions": [],
+      "announcement_note": null,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": "focused transformations, extraction, summarization",
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "qualitative, moderate"
+    },
+    {
+      "id": "gpt-5.6-luna",
+      "name": "GPT-5.6 Luna",
+      "family": "Luna",
+      "release_date": null,
+      "lifecycle": "active",
+      "auth": [
+        "chatgpt"
+      ],
+      "subscription_eligibility": null,
+      "min_cli": null,
+      "public_availability": "unknown",
+      "reasoning": [
+        "low",
+        "medium",
+        "high",
+        "xhigh",
+        "max"
+      ],
+      "reasoning_scope": "local picker",
+      "plan_speeds": [
+        "standard"
+      ],
+      "speed_consumption": {
+        "standard": {
+          "included": 1,
+          "credits": 1
+        }
+      },
+      "default_context": 272000,
+      "max_context": 872000,
+      "max_output": null,
+      "context_evidence": "installed client catalog snapshot",
+      "api_max_output": null,
+      "five_hour_plus": null,
+      "weekly": null,
+      "shared_quota": null,
+      "credits_per_million": [
+        5,
+        0.5,
+        30
+      ],
+      "api_usd_per_million_short_context": null,
+      "promotions": [],
+      "announcement_note": null,
+      "modalities": [
+        "text",
+        "image"
+      ],
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": null,
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "unknown"
+    },
+    {
+      "id": "gpt-5.6-sol",
+      "name": "GPT-5.6 Sol",
+      "family": "Sol",
+      "release_date": null,
+      "lifecycle": "deprecated",
+      "auth": null,
+      "subscription_eligibility": null,
+      "min_cli": null,
+      "public_availability": "deprecated",
+      "reasoning": null,
+      "reasoning_scope": null,
+      "plan_speeds": [],
+      "speed_consumption": {},
+      "default_context": null,
+      "max_context": null,
+      "max_output": null,
+      "context_evidence": null,
+      "api_max_output": null,
+      "five_hour_plus": null,
+      "weekly": null,
+      "shared_quota": null,
+      "credits_per_million": [
+        125,
+        12.5,
+        750
+      ],
+      "api_usd_per_million_short_context": null,
+      "promotions": [
+        {
+          "scope": "purchased credit promotion ended per pricing page",
+          "ends": "2026-11-21",
+          "multiplier": null,
+          "source": "https://learn.chatgpt.com/docs/pricing.md"
+        }
+      ],
+      "announcement_note": null,
+      "modalities": null,
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": null,
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "unknown"
+    },
+    {
+      "id": "gpt-5.6-terra",
+      "name": "GPT-5.6 Terra",
+      "family": "Terra",
+      "release_date": null,
+      "lifecycle": "deprecated",
+      "auth": null,
+      "subscription_eligibility": null,
+      "min_cli": null,
+      "public_availability": "deprecated",
+      "reasoning": null,
+      "reasoning_scope": null,
+      "plan_speeds": [],
+      "speed_consumption": {},
+      "default_context": null,
+      "max_context": null,
+      "max_output": null,
+      "context_evidence": null,
+      "api_max_output": null,
+      "five_hour_plus": null,
+      "weekly": null,
+      "shared_quota": null,
+      "credits_per_million": [
+        50,
+        2.5,
+        300
+      ],
+      "api_usd_per_million_short_context": null,
+      "promotions": [],
+      "announcement_note": null,
+      "modalities": null,
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": null,
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "unknown"
+    },
+    {
+      "id": "gpt-5.5",
+      "name": "GPT-5.5",
+      "family": null,
+      "release_date": null,
+      "lifecycle": "retired",
+      "auth": null,
+      "subscription_eligibility": null,
+      "min_cli": null,
+      "public_availability": "retired",
+      "reasoning": null,
+      "reasoning_scope": null,
+      "plan_speeds": [],
+      "speed_consumption": {},
+      "default_context": null,
+      "max_context": null,
+      "max_output": null,
+      "context_evidence": null,
+      "api_max_output": null,
+      "five_hour_plus": null,
+      "weekly": null,
+      "shared_quota": null,
+      "credits_per_million": null,
+      "api_usd_per_million_short_context": null,
+      "promotions": [],
+      "announcement_note": null,
+      "modalities": null,
+      "api_modalities": null,
+      "benchmark_refs": [],
+      "capabilities": null,
+      "limitations": [],
+      "sources": [
+        "https://learn.chatgpt.com/docs/models.md",
+        "https://learn.chatgpt.com/docs/pricing.md"
+      ],
+      "verified": "2026-12-11",
+      "evidence": "public documentation and local picker where observed",
+      "recommendation_confidence": "unknown"
+    }
+  ]
+}

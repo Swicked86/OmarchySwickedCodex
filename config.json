@@ -1,0 +1,23 @@
+{
+  "plan": "Plus",
+  "review_days": 14,
+  "five_hour_reserve_percent": 20,
+  "weekly_reserve_percent": 20,
+  "conservation_margin_percent": 20,
+  "quota_ttl_seconds": 1800,
+  "availability_ttl_days": 14,
+  "context_thresholds_percent": [65, 80, 90],
+  "log_entries": 200,
+  "history_entries": 12,
+  "routing_log": false,
+  "metrics": false,
+  "promotion_timezone": "America/Los_Angeles",
+  "preferences": {
+    "simple": ["gpt-6-luna", "gpt-6.2-sol"],
+    "visual": ["gpt-6.1-terra", "gpt-6.2-sol", "gpt-6.3-astra"],
+    "general": ["gpt-6.2-sol", "gpt-6.1-sol", "gpt-6-sol"],
+    "complex": ["gpt-6.3-astra", "gpt-6.2-astra", "gpt-6.2-sol", "gpt-6-astra"],
+    "high-risk": ["gpt-6.3-astra", "gpt-6.2-astra", "gpt-6.2-sol", "gpt-6-astra"],
+    "large-context": ["gpt-6.2-sol", "gpt-6.1-sol", "gpt-6.3-astra", "gpt-6.2-astra"]
+  }
+}

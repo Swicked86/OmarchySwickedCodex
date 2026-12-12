@@ -1,0 +1,13 @@
+{
+  "pricing": "https://learn.chatgpt.com/docs/pricing.md",
+  "models": "https://learn.chatgpt.com/docs/models.md",
+  "selection": "https://learn.chatgpt.com/docs/model-selection.md",
+  "speed": "https://learn.chatgpt.com/docs/agent-configuration/speed.md",
+  "release": "https://learn.chatgpt.com/docs/whats-new/gpt-63-astra.md",
+  "changelog": "https://learn.chatgpt.com/docs/whats-new.md",
+  "automation": "https://learn.chatgpt.com/docs/automations.md",
+  "commands": "https://learn.chatgpt.com/docs/developer-commands.md",
+  "app-server": "https://learn.chatgpt.com/docs/app-server.md",
+  "api-pricing": "https://developers.openai.com/api/docs/pricing.md",
+  "astra-api": "https://developers.openai.com/api/docs/models/gpt-6.3-astra.md"
+}

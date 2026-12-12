@@ -1,0 +1,18 @@
+[
+  {
+    "id": "terminal-bench-4.1-astra-63",
+    "name": "Terminal-Bench",
+    "version": "4.1",
+    "evaluation_date": null,
+    "publication_date": "2026-12-11",
+    "model": "gpt-6.3-astra",
+    "configuration": null,
+    "reasoning_effort": null,
+    "harness": null,
+    "result": {
+      "percent": 67.3
+    },
+    "source": "https://openai.com/index/introducing-gpt-6-3-astra/",
+    "limitations": "Publisher result. Do not infer Codex Plus consumption or compare unlike harnesses or effort settings."
+  }
+]
